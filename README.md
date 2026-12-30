@@ -45,6 +45,7 @@ My journey of learning Data Structures and Algorithms in C++, with solutions, no
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/chayan2006/DSA_Journey/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/chayan2006/DSA_Journey/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/chayan2006/DSA_Journey/tree/master/0643-maximum-average-subarray-i) |
+| [0724-find-pivot-index](https://github.com/chayan2006/DSA_Journey/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/chayan2006/DSA_Journey/tree/master/1004-max-consecutive-ones-iii) |
 | [1254-number-of-closed-islands](https://github.com/chayan2006/DSA_Journey/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/chayan2006/DSA_Journey/tree/master/1267-count-servers-that-communicate) |
@@ -420,6 +421,7 @@ My journey of learning Data Structures and Algorithms in C++, with solutions, no
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/chayan2006/DSA_Journey/tree/master/0238-product-of-array-except-self) |
+| [0724-find-pivot-index](https://github.com/chayan2006/DSA_Journey/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/chayan2006/DSA_Journey/tree/master/1004-max-consecutive-ones-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/chayan2006/DSA_Journey/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 ## Longest Increasing Subsequence
